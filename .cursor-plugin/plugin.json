@@ -1,0 +1,21 @@
+{
+  "name": "agent-memory",
+  "displayName": "agent-memory",
+  "version": "1.0.0",
+  "description": "Shared local memory for coding agents. Read and write one store so Cursor, Claude Code, Codex, and Gemini do not start from zero.",
+  "author": {
+    "name": "1ststepai"
+  },
+  "homepage": "https://github.com/1ststepai/agent-memory",
+  "repository": "https://github.com/1ststepai/agent-memory",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "agent-skills",
+    "cursor"
+  ],
+  "category": "productivity",
+  "skills": "./skills",
+  "rules": "./rules",
+  "hooks": "./hooks/cursor-hooks.json"
+}

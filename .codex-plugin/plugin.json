@@ -1,0 +1,26 @@
+{
+  "name": "agent-memory",
+  "version": "1.0.0",
+  "description": "Shared local memory for coding agents. Read and write one store so Cursor, Claude Code, Codex, and Gemini do not start from zero.",
+  "author": {
+    "name": "1ststepai",
+    "url": "https://github.com/1ststepai"
+  },
+  "homepage": "https://github.com/1ststepai/agent-memory",
+  "repository": "https://github.com/1ststepai/agent-memory",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "agent-skills",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "agent-memory",
+    "shortDescription": "Shared local memory so coding agents do not start from zero.",
+    "longDescription": "Loads the agent-memory skill. At session start, read the local store under ~/.agent-memory. When the user says remember this, or a durable decision, preference, gotcha, fact, or context is settled, write it there. Remote sync is off by default and the client is not implemented.",
+    "developerName": "1ststepai",
+    "category": "Productivity",
+    "websiteURL": "https://github.com/1ststepai/agent-memory"
+  }
+}

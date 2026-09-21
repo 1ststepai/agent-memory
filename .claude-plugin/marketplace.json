@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "agent-memory",
+  "version": "1.0.0",
+  "description": "GitHub marketplace for the agent-memory Claude Code plugin. Add this repository — it is not an Anthropic official catalog listing.",
+  "owner": {
+    "name": "1ststepai",
+    "url": "https://github.com/1ststepai"
+  },
+  "plugins": [
+    {
+      "name": "agent-memory",
+      "source": "./",
+      "description": "Shared local memory for coding agents. Read and write one store so sessions do not start from zero.",
+      "version": "1.0.0",
+      "author": {
+        "name": "1ststepai",
+        "url": "https://github.com/1ststepai"
+      },
+      "homepage": "https://github.com/1ststepai/agent-memory",
+      "repository": "https://github.com/1ststepai/agent-memory",
+      "license": "MIT",
+      "keywords": [
+        "memory",
+        "agent-skills",
+        "claude-code"
+      ],
+      "category": "productivity",
+      "skills": "./skills/"
+    }
+  ]
+}
