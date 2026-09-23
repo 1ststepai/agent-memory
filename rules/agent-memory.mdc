@@ -1,0 +1,16 @@
+---
+description: Load shared local agent-memory at session start and record durable decisions
+alwaysApply: true
+---
+
+At the start of a session, before editing, load shared local memory by running
+`agent-memory session-start` (or `~/.agent-memory/agent-memory session-start`,
+or `python3 -m agent_memory session-start` from a clone). Use the result as
+working context. Do not recite it unless it changes the task.
+
+When the user says "remember this", or a durable decision, preference, gotcha,
+fact, or project context is settled, save it with `agent-memory remember`.
+
+The store is local (`~/.agent-memory` or `%USERPROFILE%\.agent-memory`). Do not
+enable remote sync, copy the store into git, or save secrets. Follow the
+agent-memory skill for types and flags.
